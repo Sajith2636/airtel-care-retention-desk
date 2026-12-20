@@ -1,0 +1,11 @@
+.env
+data/care.db
+data/care.db-*
+__pycache__/
+.pytest_cache/
+.venv/
+*.tmp
+*.pyc
+*.png
+*.svg
+*.pdf
