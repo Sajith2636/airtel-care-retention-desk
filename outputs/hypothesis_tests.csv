@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,"One-sample t test, mean versus 24 hours",7.304176284104493,3491,3.4391931805542524e-13,reject_H0
+T2,"Independent t test, weekdays versus weekends",-1.3413185632874682,3490,0.17990432259572067,fail_to_reject_H0
+T3,"Paired t test, agent hours before versus after",4.818961631162931,29,4.19496826879885e-05,reject_H0
+T4,"One-way ANOVA, mean resolution by metro",12.381246932660217,3,4.9639262232253783e-08,reject_H0
+T5,"Pearson chi-square, metro versus channel",42.39083903174848,6,1.53930138850566e-07,reject_H0
